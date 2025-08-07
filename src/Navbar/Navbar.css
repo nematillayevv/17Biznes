@@ -1,0 +1,63 @@
+.deas{
+    display: flex;
+    justify-content: center;
+}
+.deas .p1{
+text-align: center;
+font-family: Rubik;
+font-weight: 500;
+font-size: 36px;
+text-align: center;
+width: 599px;
+height: 86px;
+margin-top: 258px;
+left: 626px;
+}
+.lin{
+    box-shadow: 5px 5px 15px 2px rgba(93, 91, 100, 0.1);
+}
+.lin .p1{
+    font-family: Rubik;
+font-weight: 500;
+font-size: 18px;
+
+text-align: center;
+    width: 310px;
+height: 21px;
+color:black;
+}
+.lin .p2{
+    font-family: Rubik;
+font-weight: 300;
+font-size: 16px;
+
+text-align: center;
+    width: 310px;
+height: 57px;
+color: #263238;
+}
+.timn{
+    display: flex;
+    justify-content: center;
+}
+.timn button{
+    width: 214px;
+height: 51px;
+top: 374px;
+left: 873px;
+border-radius: 81px;
+padding-top: 15px;
+padding-right: 30px;
+padding-bottom: 15px;
+padding-left: 30px;
+gap: 10px;
+background-color:#0084FF ;
+color: #FFFFFF;
+
+}
+.sef{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+}

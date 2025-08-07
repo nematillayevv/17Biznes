@@ -1,0 +1,66 @@
+.gul{
+    margin-top: 200px;
+} 
+.kap{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    margin-left: 180px;
+    margin-right: 300px;
+}
+.kap button{
+    width: 130px;
+height: 31px;
+border-width: 1px;
+background-color: #FFFFFF;
+}
+.tin{
+    width: 1030px;
+    margin-right: 300px;
+}
+.turlar{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.kol img{
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.kol{
+    box-shadow: 5px 5px 15px 2px rgba(93, 91, 100, 0.1);
+}
+.kol .p1{
+    display: flex;
+    justify-content: center;
+    font-family: Rubik;
+font-weight: 300;
+font-size: 36px;
+text-align: center;
+
+}
+.kol .p2{
+       
+    font-family: Rubik;
+font-weight: 500;
+font-size: 18px;
+text-align: center;
+width: 210px;
+height: 21px;
+
+}
+.kol .p3{
+display: flex;
+justify-content: center;
+font-family: Rubik;
+font-weight: 300;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+width: 210px;
+height: 57px;
+
+
+}

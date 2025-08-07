@@ -1,0 +1,34 @@
+.qism1{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 200px;
+}
+.ofis{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+}
+.sigma{
+    display: flex;
+    justify-content: center;
+    box-shadow: 5px 5px 15px 2px rgba(93, 91, 100, 0.1);
+
+}
+.sim .p1{
+font-family: Rubik;
+font-weight: 500;
+font-size: 18px;
+width: 250px;
+height: 21px;
+}
+.sim .p2{
+    font-family: Rubik;
+font-weight: 300;
+font-size: 16px;
+width: 250px;
+height: 152px;
+
+
+}
